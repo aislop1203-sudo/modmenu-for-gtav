@@ -1,0 +1,721 @@
+[     0.000] Z-ROX 0.2.7 running zrox-trainer 0.1.0 (mod 1 of 1); game timestamp 0x6af783d4
+[     0.001] storage: the menu's files are in the program's Data folder
+[     0.002] config: embedded 392 bytes, zrox.toml read
+[     0.003] config: 10 saved setting(s) read from mods\zrox-trainer\settings.toml
+[     0.004] mod: zrox-trainer 0.1.0
+[     0.005] action `spawn_vehicle` on F5
+[     0.005] action `free_camera` on Home
+[     0.006] action `camera_forward` on Numpad8
+[     0.007] action `camera_back` on Numpad2
+[     0.008] action `camera_left` on Numpad4
+[     0.008] action `camera_right` on Numpad6
+[     0.009] action `camera_up` on Numpad9
+[     0.010] action `camera_down` on Numpad3
+[     0.011] action `camera_tilt_up` on Numpad7
+[     0.011] action `camera_tilt_down` on Numpad1
+[     0.012] action `camera_zoom_in` on NumpadAdd
+[     0.012] action `camera_zoom_out` on NumpadSubtract
+[     0.013] action `teleport_waypoint` on End
+[     0.014] action `menu` on F4
+[     0.014] action `spawn_companion` on F10
+[     0.015] action `spawn_prop` on F11
+[     0.016] action `give_weapons` on F6
+[     0.017] action `clear_wanted` on F7
+[     0.017] action `invincible` on F9
+[     0.018] action `never_wanted` on F8
+[     0.019] action `swap_character` on Insert
+[     0.020] action `inspect` on F12
+[     0.020] action `look` on Shift+F12
+[     0.021] running actions on thread 29048 (the thread of the first cheat-input call)
+[     0.022] bus: at 0x564950000000, mod slot 0 (generation 2), 0 export(s); 0 other mod(s) running
+[     0.033] pad: the host shares the controller with the menu
+[     0.034] actions now run on thread 38592 (the previous one stopped calling)
+[     0.035] bindings: 0 row binding(s) loaded
+[     0.036] language: Portuguese (Brazil) (kept)
+[     0.037] settings: Z-ROX settings.txt is kept in the program's folder
+[     0.060] selfcheck: input gate call 1 0x007a4339 ok
+[     0.061] selfcheck: input gate call 2 0x007a4350 ok
+[     0.061] selfcheck: input gate call 3 0x007a4364 ok
+[     0.062] selfcheck: input gate call 4 0x007a4378 ok
+[     0.063] selfcheck: input gate call 5 0x007a438c ok
+[     0.063] selfcheck: input gate call 6 0x007a43a0 ok
+[     0.064] selfcheck: input gate call 7 0x007a43b4 ok
+[     0.064] selfcheck: input gate call 8 0x007a43cb ok
+[     0.065] selfcheck: input gate call 9 0x007a43e2 ok
+[     0.066] selfcheck: input gate call 10 0x007a43f6 ok
+[     0.066] selfcheck: input gate call 11 0x007a440a ok
+[     0.067] selfcheck: input gate call 12 0x007a4421 ok
+[     0.067] selfcheck: input gate call 13 0x007a4438 ok
+[     0.068] selfcheck: input gate call 14 0x007a444e ok
+[     0.069] selfcheck: input gate call 15 0x007a4494 ok
+[     0.069] selfcheck: input gate call 16 0x007a44dd ok
+[     0.070] selfcheck: input gate call 17 0x007a4671 ok
+[     0.070] selfcheck: black bars 0x01914942 ok
+[     0.071] selfcheck: no spread call 0x0252a548 ok
+[     0.072] selfcheck: safety call 0x04befc0a ok
+[     0.072] selfcheck: safety call 0x02882692 ok
+[     0.073] selfcheck: jiggle call 0x04e3334b ok
+[     0.073] selfcheck: jiggle call 0x00446f31 ok
+[     0.074] selfcheck: jiggle call 0x033819ef ok
+[     0.075] selfcheck: jiggle call 0x039e31e8 ok
+[     0.075] selfcheck: jiggle call 0x039e3254 ok
+[     0.076] selfcheck: jiggle call 0x003b1a18 ok
+[     0.076] selfcheck: jiggle call 0x003b1d47 ok
+[     0.077] selfcheck: jiggle call 0x0133a798 ok
+[     0.077] selfcheck: jiggle call 0x003ae5f1 ok
+[     0.078] selfcheck: jiggle call 0x035b3f4c ok
+[     0.079] selfcheck: jiggle call 0x035b6a52 ok
+[     0.079] selfcheck: jiggle call 0x035ac160 ok
+[     0.080] selfcheck: traffic speed function 0x051b7a00 ok
+[     0.080] selfcheck: our movies in the game's draw list ok
+[     0.081] selfcheck: cursor filter import slots ok
+[     0.082] selfcheck: menu panel at its own place ok
+[     0.082] selfcheck: player protection (damage multipliers, proof flags, health recharge) ok
+[     0.083] selfcheck: 38 sites, all put back (at the start)
+[     0.084] guard: the game's health set on NPCs being removed is guarded (2 calls)
+[     0.084] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[     0.085] never wanted: off (level 0 (highest 6), points 0, cap 17010 (game's default 17010), threshold 5 = 9500, 6 = 17011: the cap is below the six-star threshold)
+[     0.085] freeze time: off, the clock runs again at (14, 30)
+[     0.086] Saved Z-ROX settings restored
+[     0.087] ultimate: native unlock applied (on by default)
+[     0.088] gave weapon 0xcecd88ab with 500 rounds
+[     0.088] gave weapon 0x78f78bad with 500 rounds
+[     0.089] ultimate: weapons given (on by default)
+[     0.090] menu: remember the page on, a place of the last session is kept
+[     0.091] game priority: Normal -> Above normal (put back at unload)
+[     0.102] drawing weapon 0xcecd88ab (script request)
+[     0.104] drawing weapon 0x78f78bad (script request)
+[     0.127] the cheat-input handler also ran on thread 18972; presses seen there are queued for the home thread
+[     0.152] the cheat-input handler also ran on thread 38732; presses seen there are queued for the home thread
+[     0.177] the cheat-input handler also ran on thread 38752; presses seen there are queued for the home thread
+[     0.225] the cheat-input handler also ran on thread 29048; presses seen there are queued for the home thread
+[     0.686] the cheat-input handler also ran on thread 10528; presses seen there are queued for the home thread
+[     0.881] the cheat-input handler also ran on thread 9968; presses seen there are queued for the home thread
+[     0.994] the cheat-input handler also ran on thread 15740; presses seen there are queued for the home thread
+[     1.105] invincibility re-applied (the game had changed it)
+[     2.794] actions now run on thread 38752 (the previous one stopped calling)
+[     2.796] menu: opened where it was: page 0 row 1, 1 page(s) deep
+[     2.887] language: the menu movie has 327 KB of letters made in 87 ms; it can draw 17 of 17 languages (en zh-Hans zh-Hant es-MX es-ES pt-BR ru fr de it pl ja ko tr hi vi id)
+[     2.888] language: hi: 122 shapes made (one for each cluster of letters its texts use)
+[     2.889] language: zh-Hans: 121 letters needed, 121 of them made by this language, 0 more as its own shape of a letter another language made first
+[     2.889] language: zh-Hant: 120 letters needed, 45 of them made by this language, 75 more as its own shape of a letter another language made first
+[     2.890] language: ja: 128 letters needed, 96 of them made by this language, 32 more as its own shape of a letter another language made first
+[     2.891] language: ko: 107 letters needed, 107 of them made by this language, 0 more as its own shape of a letter another language made first
+[     2.891] language: 107 letters that Chinese, Japanese and Korean share have a shape of their own per language (0 had no code left: those are drawn in the first language's face)
+[     2.892] language: private codes: 122 Hindi clusters and 107 shapes of shared letters, 229 of 6400 in use
+[     2.893] ui: screen canvas Some((3840.0, 2160.0)), first view Some((3840.0, 2160.0)); mod movies are made at Some((3840.0, 2160.0))
+[     2.899] menu: movie loaded
+[     2.900] mouse: filter via import slots: SetCursorPos (the game program), ClipCursor (the game program), GetAsyncKeyState (the game program), GetAsyncKeyState (shell32.dll), GetAsyncKeyState (inputhost.dll), GetAsyncKeyState (NvMemMapStoragex.dll), GetAsyncKeyState (nvwgf2umx.dll), SetCursorPos (nvspcap64.dll), ClipCursor (nvspcap64.dll), GetAsyncKeyState (nvspcap64.dll), GetAsyncKeyState (textinputframework.dll) (11 slots); while the menu has the cursor: no re-centring, no clip, mouse buttons kept from the game
+[     2.910] input: while the menu is open the game gets no controller values (17 calls of its pad update)
+[     2.911] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[     2.912] actions now run on thread 38592 (the previous one stopped calling)
+[     2.918] menu: on screen
+[     2.919] menu: shown (the game's UI is 3840 x 2160)
+[     2.983] actions now run on thread 38752 (the previous one stopped calling)
+[     3.033] actions now run on thread 18972 (the previous one stopped calling)
+[     3.064] the cheat-input handler also ran on thread 38592; presses seen there are queued for the home thread
+[    31.340] customise: parts library read: 52783 entries, 52783 usable (25 memory regions asked)
+[   682.408] menu: step Down from the controller
+[   683.278] menu: step Enter from the controller
+[   683.967] menu: step Escape from the controller
+[   724.573] menu: step Escape from the controller
+[   724.574] menu: closed on page 0 row 9 (1 page(s) deep): kept for the next opening
+[   724.575] menu: closed, the movie is off the game's draw list
+[   724.615] bindings: 0 row(s) found in the menu, 0 missing
+[   725.240] character Vicki: model among 2714 ped models: Some(Model(7135739337485875258))
+[   725.244] animals: 261 animal models in the game (261 offered, 260 named)
+[   725.255] props: 45283 object models in the game; 15115 of the table's 23320 named props registered here, 23320 offered (the rest load through the model hold), 30168 without a name
+[   725.308] lists: walk of the menu took 73 ms (24741 rows)
+[   725.348] lists: 24741 rows written for the settings window (327 vehicles, 131 weapons, 0 places, 3 saved NPCs, 15 weathers)
+[   727.233] menu: opened where it was: page 0 row 9, 1 page(s) deep
+[   727.235] menu: on screen
+[   727.236] menu: shown (the game's UI is 3840 x 2160)
+[   727.263] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   728.474] menu: step Up from the keyboard
+[   728.648] menu: step Up from the keyboard
+[   728.798] menu: step Up from the keyboard
+[   728.950] menu: step Up from the keyboard
+[   729.426] menu: step Up from the keyboard
+[   729.597] menu: step Up from the keyboard
+[   729.745] menu: step Up from the keyboard
+[   729.920] menu: step Up from the keyboard
+[   730.091] menu: step Up from the keyboard
+[   730.686] menu: step Enter from the keyboard
+[   731.279] menu: step Down from the keyboard
+[   731.500] menu: step Down from the keyboard
+[   736.401] weapon slot limit off
+[   736.403] weapons: Carry every weapon switched on before a give (the carry limit is lifted)
+[   736.404] Carry limit lifted so every weapon fits
+[   739.484] gave weapon 0x78f78bad with 250 rounds
+[   739.486] AdB PD-90: 250 rounds
+[   739.531] drawing weapon 0x78f78bad (script request)
+[   742.209] no spread: the player's spread call now goes through the stub
+[   742.211] bullets: shots are counted in the game's fire path
+[   742.212] Explosive bullets: on
+[   742.647] Infinite ammo: on
+[   742.651] saved current settings to the trainer's settings.toml
+[   743.418] Weapons anywhere: on
+[   746.610] menu: closed on page 0 row 3 (1 page(s) deep): kept for the next opening
+[   746.612] menu: closed, the movie is off the game's draw list
+[   746.869] lists: walk of the menu took 61 ms (24741 rows)
+[   746.911] lists: 24741 rows written for the settings window (327 vehicles, 131 weapons, 0 places, 3 saved NPCs, 15 weathers)
+[   754.532] menu: opened where it was: page 0 row 3, 1 page(s) deep
+[   754.534] menu: on screen
+[   754.535] menu: shown (the game's UI is 3840 x 2160)
+[   754.557] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   755.916] menu: step Down from the keyboard
+[   756.262] menu: step Down from the keyboard
+[   756.510] menu: step Down from the keyboard
+[   756.735] menu: step Down from the keyboard
+[   757.499] menu: step Up from the keyboard
+[   757.723] menu: step Up from the keyboard
+[   758.121] menu: step Down from the keyboard
+[   758.370] menu: step Up from the keyboard
+[   758.520] menu: step Up from the keyboard
+[   758.693] menu: step Up from the keyboard
+[   758.868] menu: step Up from the keyboard
+[   759.562] menu: step Down from the keyboard
+[   764.821] model 0x63073d1ee4a0783a: requested with outfit c9754acf (id 13ee48c8 ff030404, request word 0x405b)
+[   764.823] Loading Vicki...
+[   765.283] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-5327.3, 3509.2, 66.6)
+[   765.284] player model: now model 0x63073d1ee4a0783a
+[   765.285] Playing as Vicki
+[   765.329] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[   765.330] invincibility applied to the new player ped
+[   765.331] weapon slot limit lifted on the player ped
+[   765.332] character Vicki: created in one of the game's outfits for the model, wears 35 item(s)
+[   765.332] character Vicki: took off bdee046e, which this runtime draws as noise
+[   767.743] menu: closed on page 0 row 1 (1 page(s) deep): kept for the next opening
+[   767.744] menu: closed, the movie is off the game's draw list
+[   768.488] outfit: remembered Jason (44 items)
+[   774.962] menu: opened where it was: page 0 row 1, 1 page(s) deep
+[   774.964] menu: on screen
+[   774.965] menu: shown (the game's UI is 3840 x 2160)
+[   774.988] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   778.553] menu: step Down from the keyboard
+[   778.751] menu: step Down from the keyboard
+[   779.022] menu: step Enter from the keyboard
+[   779.397] menu: step Down from the keyboard
+[   779.621] menu: step Down from the keyboard
+[   780.096] menu: step Up from the keyboard
+[   780.267] menu: step Up from the keyboard
+[   780.471] menu: step Enter from the keyboard
+[   780.812] menu: step Down from the keyboard
+[   781.280] menu: step Down from the keyboard
+[   781.572] menu: step Down from the keyboard
+[   781.928] menu: step Up from the keyboard
+[   784.547] gave weapon 0x78f78bad with 250 rounds
+[   784.548] AdB PD-90: 250 rounds
+[   784.596] drawing weapon 0x78f78bad (equip request)
+[   788.654] gave weapon 0xd1882243 with 250 rounds
+[   788.656] AdB M350: 250 rounds
+[   788.703] drawing weapon 0xd1882243 (equip request)
+[   792.122] menu: closed on page 0 row 3 (1 page(s) deep): kept for the next opening
+[   792.123] menu: closed, the movie is off the game's draw list
+[   795.093] bullets: 1 shot(s) (Machine gun, fire path Some(1), clip 0), blast at (-5284.1, 3543.3, 64.0), 36.5 m away (shot line)
+[   795.094] bullets: shots 1 blasts 0 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   795.143] bullets: blast at (-5284.06, 3543.30, 63.99)
+[   796.213] bullets: 1 shot(s) (Machine gun, fire path Some(1), clip 0), blast at (-5290.2, 3539.1, 64.4), 28.9 m away (shot line)
+[   796.214] bullets: shots 2 blasts 1 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   796.275] bullets: blast at (-5290.23, 3539.05, 64.43)
+[   797.230] bullets: shots 2 blasts 2 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   804.432] bullets: 1 shot(s) (SMG, fire path Some(1), clip 0), blast at (-5312.6, 3535.2, 65.8), 7.7 m away (shot line)
+[   804.433] bullets: shots 3 blasts 2 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   804.459] bullets: blast at (-5312.55, 3535.24, 65.83)
+[   804.545] bullets: 1 shot(s) (SMG, fire path Some(1), clip 0), blast at (-5311.3, 3533.1, 65.5), 5.6 m away (shot line)
+[   804.605] bullets: blast at (-5311.30, 3533.10, 65.53)
+[   806.538] bullets: shots 4 blasts 4 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   811.316] bullets: 1 shot(s) (SMG, fire path Some(1), clip 0), blast at (-5248.9, 3422.4, 64.7), 119.3 m away (shot line)
+[   811.318] bullets: shots 5 blasts 4 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   811.371] bullets: blast at (-5248.94, 3422.37, 64.75)
+[   812.129] bullets: 1 shot(s) (SMG, fire path Some(1), clip 0), blast at (-5284.7, 3497.7, 65.3), 34.9 m away (shot line)
+[   812.185] bullets: blast at (-5284.68, 3497.66, 65.30)
+[   812.329] bullets: shots 6 blasts 6 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   821.389] menu: opened where it was: page 0 row 3, 1 page(s) deep
+[   821.391] menu: on screen
+[   821.392] menu: shown (the game's UI is 3840 x 2160)
+[   821.419] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   823.724] menu: step Enter from the keyboard
+[   824.234] menu: step Down from the keyboard
+[   824.391] menu: step Down from the keyboard
+[   824.704] menu: step Enter from the keyboard
+[   824.737] no spread: the spread call is the game's own again
+[   824.739] bullets: shots 6 blasts 6 dropped 0 (sky 0, merged 0, not blown up 0, nukes 0, refused by the game 0)
+[   824.740] Explosive bullets: off
+[   825.064] menu: step Down from the keyboard
+[   825.259] menu: step Down from the keyboard
+[   825.414] menu: step Down from the keyboard
+[   826.581] menu: step Escape from the keyboard
+[   826.938] menu: step Escape from the keyboard
+[   826.939] menu: closed, the movie is off the game's draw list
+[   849.285] menu: opened where it was: page 0 row 3, 1 page(s) deep
+[   849.287] menu: on screen
+[   849.288] menu: shown (the game's UI is 3840 x 2160)
+[   849.314] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   850.006] menu: step Enter from the keyboard
+[   850.390] menu: step Down from the keyboard
+[   850.588] menu: step Down from the keyboard
+[   850.753] menu: step Down from the keyboard
+[   850.940] menu: step Down from the keyboard
+[   851.243] menu: step Down from the keyboard
+[   851.546] menu: step Enter from the keyboard
+[   851.574] no spread: the player's spread call now goes through the stub
+[   851.575] No bullet spread: on
+[   853.482] menu: closed on page 46 row 5 (2 page(s) deep): kept for the next opening
+[   853.483] menu: closed, the movie is off the game's draw list
+[   895.641] outfit: remembered Jason (45 items)
+[   895.643] outfit: remembered Jason (44 items)
+[   895.958] teleport: to the waypoint at (-1119.7, -1202.8), waiting at height 159.3
+[   895.959] Teleporting to the waypoint
+[   896.045] teleport: on the ground at (-1119.7, -1202.8, 94.2)
+[   911.294] menu: opened where it was: page 46 row 5, 2 page(s) deep
+[   911.296] menu: on screen
+[   911.297] menu: shown (the game's UI is 3840 x 2160)
+[   911.314] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   912.793] menu: step Escape from the keyboard
+[   913.148] menu: step Up from the keyboard
+[   913.562] menu: step Down from the keyboard
+[   913.836] menu: step Enter from the keyboard
+[   914.844] menu: step Enter from the keyboard
+[   915.436] menu: step Down from the keyboard
+[   915.672] menu: step Down from the keyboard
+[   915.829] menu: step Down from the keyboard
+[   916.010] menu: step Down from the keyboard
+[   916.284] menu: step Down from the keyboard
+[   916.582] menu: step Enter from the keyboard
+[   917.373] menu: step Enter from the keyboard
+[   917.374] gave weapon 0xf6f083a9 with 250 rounds
+[   917.375] Fairview FF-50: 250 rounds
+[   917.415] drawing weapon 0xf6f083a9 (equip request)
+[   918.992] gave weapon 0x13a8dc79 with 250 rounds
+[   918.994] Fortune & Son Laird 350: 250 rounds
+[   919.030] drawing weapon 0x13a8dc79 (equip request)
+[   921.893] menu: closed on page 0 row 3 (1 page(s) deep): kept for the next opening
+[   921.895] menu: closed, the movie is off the game's draw list
+[   961.882] menu: opened where it was: page 0 row 3, 1 page(s) deep
+[   961.884] menu: on screen
+[   961.885] menu: shown (the game's UI is 3840 x 2160)
+[   961.903] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[   965.690] menu: step Down from the keyboard
+[   966.506] menu: step Down from the keyboard
+[   966.959] menu: step Down from the keyboard
+[   967.390] menu: step Down from the keyboard
+[   967.718] menu: step Up from the keyboard
+[   967.889] menu: step Up from the keyboard
+[   968.127] menu: step Up from the keyboard
+[   968.280] menu: step Up from the keyboard
+[   968.542] menu: step Up from the keyboard
+[   971.114] menu: step Up from the keyboard
+[   971.414] menu: step Down from the keyboard
+[   971.584] menu: step Down from the keyboard
+[   981.239] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.240] model 0x27169b29eb40b641: requested (id 0xb00af00, request word 0x00e3)
+[   981.274] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.319] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.362] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.384] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.429] spawn: model 0x27169b29eb40b641 box z -1.04..7.62, ground 93.22: origin at 94.41 (was 94.21)
+[   981.430] spawned model 0x27169b29eb40b641 at (-1118.1, -1206.6, 94.4)
+[   981.760] spawn: seated after 300 ms
+[   984.959] menu: closed on page 0 row 2 (1 page(s) deep): kept for the next opening
+[   984.961] menu: closed, the movie is off the game's draw list
+[   988.712] people: 1 within 40 m, none recognised as an adult
+[   988.715] people: model ba83fd7bcc9015c9 wears 0 items (0 adult heads, 0 child items, 0 clothing): 
+[   988.772] lists: walk of the menu took 71 ms (24732 rows; Vehicles > Customise follows, one section a second)
+[   997.609] lists: 108 Customise rows kept from the vehicle you sit in (Vehicles > Customise walked in 8 slice(s): 115 ms in all, the longest 20 ms)
+[   997.655] lists: 24840 rows written for the settings window (327 vehicles, 131 weapons, 0 places, 3 saved NPCs, 15 weathers)
+[  1166.380] outfit: remembered Jason (45 items)
+[  1184.797] teleport: to the waypoint at (-6517.2, 4024.1), waiting at height 43.0
+[  1184.799] Teleporting to the waypoint
+[  1184.890] teleport: on the ground at (-6517.2, 4024.1, 14.2)
+[  1193.256] menu: opened where it was: page 0 row 2, 1 page(s) deep
+[  1193.259] menu: on screen
+[  1193.260] menu: shown (the game's UI is 3840 x 2160)
+[  1193.276] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1193.942] menu: step Down from the keyboard
+[  1199.754] menu: step Escape from the keyboard
+[  1200.283] menu: step Down from the keyboard
+[  1203.501] menu: step Escape from the controller
+[  1203.520] menu: closed, the movie is off the game's draw list
+[  1220.647] teleport: to the waypoint at (-5268.1, -3381.8), waiting at height 31.9
+[  1220.648] Teleporting to the waypoint
+[  1220.923] teleport: on the ground at (-5268.1, -3381.8, 12.6)
+[  1233.416] menu: opened where it was: page 0 row 2, 1 page(s) deep
+[  1233.417] menu: on screen
+[  1233.419] menu: shown (the game's UI is 3840 x 2160)
+[  1233.432] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1234.373] menu: step Down from the keyboard
+[  1234.685] menu: step Up from the keyboard
+[  1234.977] menu: step Down from the keyboard
+[  1235.147] menu: step Down from the keyboard
+[  1235.338] menu: step Down from the keyboard
+[  1235.547] menu: step Down from the keyboard
+[  1237.151] menu: step Up from the keyboard
+[  1237.338] menu: step Down from the keyboard
+[  1237.513] menu: step Down from the keyboard
+[  1237.780] menu: step Down from the keyboard
+[  1238.041] menu: step Enter from the keyboard
+[  1238.354] menu: step Down from the keyboard
+[  1239.116] hud: hid `hud`
+[  1239.117] hud: hid `hud`
+[  1239.118] hud: hid `minimap`
+[  1239.118] hud: hid `hud`
+[  1239.119] hud: hid `minimap`
+[  1239.124] hud: hid `hud`
+[  1239.125] Hide HUD: on
+[  1250.251] free camera: on
+[  1256.410] menu: closed on page 12 row 3 (3 page(s) deep): kept for the next opening
+[  1256.412] menu: closed, the movie is off the game's draw list
+[  1288.819] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1288.821] invincibility applied to the new player ped
+[  1288.821] free camera: off
+[  1290.416] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x10, the ped's own 0x0, multipliers were all 0: false)
+[  1290.418] invincibility applied to the new player ped
+[  1303.900] invincible: damage-proof flags set again (the game had changed them)
+[  1317.017] teleport: to the waypoint at (-6778.5, 2349.2), waiting at height 45.8
+[  1317.018] Teleporting to the waypoint
+[  1317.212] teleport: on the ground at (-6778.5, 2349.2, 25.8)
+[  1322.997] menu: opened where it was: page 12 row 3, 3 page(s) deep
+[  1323.004] menu: on screen
+[  1323.005] menu: shown (the game's UI is 3840 x 2160)
+[  1323.028] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1323.612] menu: closed, the movie is off the game's draw list
+[  1330.133] teleport: to the waypoint at (-6884.7, 2262.3), waiting at height 43.0
+[  1330.135] Teleporting to the waypoint
+[  1330.805] teleport: on the ground at (-6884.7, 2262.3, 18.6)
+[  1335.373] menu: opened where it was: page 12 row 3, 3 page(s) deep
+[  1335.374] menu: on screen
+[  1335.375] menu: shown (the game's UI is 3840 x 2160)
+[  1335.393] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1336.488] menu: step Escape from the keyboard
+[  1337.387] menu: step Escape from the keyboard
+[  1338.016] menu: step Up from the keyboard
+[  1338.207] menu: step Up from the keyboard
+[  1338.401] menu: step Up from the keyboard
+[  1338.533] menu: step Up from the keyboard
+[  1338.665] menu: step Up from the keyboard
+[  1338.815] menu: step Up from the keyboard
+[  1338.985] menu: step Up from the keyboard
+[  1339.171] menu: step Up from the keyboard
+[  1339.492] menu: step Enter from the keyboard
+[  1340.308] menu: step Escape from the keyboard
+[  1342.863] Loading Vicki...
+[  1344.626] Loading Vicki...
+[  1348.065] Loading Vicki...
+[  1349.777] model 0x95460bfdb3907738: requested with outfit ed9eca8e (id d7c0cdff ff030604, request word 0x414c)
+[  1349.778] Loading Mandy...
+[  1350.189] spawned ped model 0x95460bfdb3907738 in its outfit ed9eca8e at (-6885.4, 2263.6, 18.6)
+[  1350.191] player model: now model 0x95460bfdb3907738
+[  1350.192] Playing as Mandy
+[  1350.233] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1350.235] invincibility applied to the new player ped
+[  1350.236] character Mandy: created in one of the game's outfits for the model, wears 36 item(s)
+[  1350.237] character Mandy: took off bdee046e, which this runtime draws as noise
+[  1350.238] model 0x63073d1ee4a0783a: requested with outfit c9754acf (id 13ee48c8 ff030404, request word 0x405b)
+[  1350.511] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-6885.4, 2263.6, 18.6)
+[  1350.513] player model: now model 0x63073d1ee4a0783a
+[  1350.514] Playing as Vicki
+[  1350.515] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-6885.4, 2263.6, 18.6)
+[  1350.517] player model: now model 0x63073d1ee4a0783a
+[  1350.517] Playing as Vicki
+[  1350.556] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1350.557] invincibility applied to the new player ped
+[  1350.558] character Vicki: created in one of the game's outfits for the model, wears 35 item(s)
+[  1350.559] character Vicki: took off bdee046e, which this runtime draws as noise
+[  1350.560] character Vicki: created in one of the game's outfits for the model, wears 35 item(s)
+[  1350.561] character Vicki: took off bdee046e, which this runtime draws as noise
+[  1350.675] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-6885.4, 2263.6, 18.6)
+[  1350.676] player model: now model 0x63073d1ee4a0783a
+[  1350.677] Playing as Vicki
+[  1350.718] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1350.719] invincibility applied to the new player ped
+[  1350.720] character Vicki: created in one of the game's outfits for the model, wears 35 item(s)
+[  1350.720] character Vicki: took off bdee046e, which this runtime draws as noise
+[  1352.249] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1352.474] model 0x63073d1ee4a0783a: requested with outfit c9754acf (id 13ee48c8 ff030404, request word 0x405b)
+[  1352.476] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-6885.4, 2263.6, 18.6)
+[  1352.478] player model: now model 0x63073d1ee4a0783a
+[  1352.479] character Vicki: game outfit c9754acf (game outfit 1 of 15)
+[  1352.479] Vicki: game outfit 1 of 15
+[  1352.516] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1352.518] invincibility applied to the new player ped
+[  1353.758] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1353.966] model 0x63073d1ee4a0783a: requested with outfit 31979dc0 (id 13ee48c8 ff030404, request word 0x4017)
+[  1353.967] Loading Vicki...
+[  1354.176] spawned ped model 0x63073d1ee4a0783a in its outfit 31979dc0 at (-6885.4, 2263.6, 18.6)
+[  1354.179] player model: now model 0x63073d1ee4a0783a
+[  1354.180] character Vicki: game outfit 31979dc0 (game outfit 2 of 15)
+[  1354.181] Vicki: game outfit 2 of 15
+[  1354.221] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1354.223] invincibility applied to the new player ped
+[  1354.958] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1355.186] model 0x63073d1ee4a0783a: requested with outfit 79468438 (id 13ee48c8 ff030404, request word 0x40bf)
+[  1355.188] Loading Vicki...
+[  1355.394] spawned ped model 0x63073d1ee4a0783a in its outfit 79468438 at (-6885.4, 2263.6, 18.6)
+[  1355.396] player model: now model 0x63073d1ee4a0783a
+[  1355.397] character Vicki: game outfit 79468438 (game outfit 3 of 15)
+[  1355.398] Vicki: game outfit 3 of 15
+[  1355.438] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1355.439] invincibility applied to the new player ped
+[  1356.460] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1356.685] model 0x63073d1ee4a0783a: requested with outfit 8e1d8774 (id 13ee48c8 ff030404, request word 0x4022)
+[  1356.686] Loading Vicki...
+[  1356.888] spawned ped model 0x63073d1ee4a0783a in its outfit 8e1d8774 at (-6885.4, 2263.6, 18.6)
+[  1356.890] player model: now model 0x63073d1ee4a0783a
+[  1356.891] character Vicki: game outfit 8e1d8774 (game outfit 4 of 15)
+[  1356.892] Vicki: game outfit 4 of 15
+[  1356.933] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1356.935] invincibility applied to the new player ped
+[  1357.689] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1357.891] model 0x63073d1ee4a0783a: requested with outfit ffdf7376 (id 13ee48c8 ff030404, request word 0x414e)
+[  1357.892] Loading Vicki...
+[  1358.096] spawned ped model 0x63073d1ee4a0783a in its outfit ffdf7376 at (-6885.4, 2263.6, 18.6)
+[  1358.098] player model: now model 0x63073d1ee4a0783a
+[  1358.099] character Vicki: game outfit ffdf7376 (game outfit 5 of 15)
+[  1358.100] Vicki: game outfit 5 of 15
+[  1358.140] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1358.142] invincibility applied to the new player ped
+[  1358.688] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1358.914] model 0x63073d1ee4a0783a: requested with outfit b714260d (id 13ee48c8 ff030404, request word 0x400e)
+[  1358.915] Loading Vicki...
+[  1359.138] spawned ped model 0x63073d1ee4a0783a in its outfit b714260d at (-6885.4, 2263.6, 18.6)
+[  1359.140] player model: now model 0x63073d1ee4a0783a
+[  1359.141] character Vicki: game outfit b714260d (game outfit 6 of 15)
+[  1359.142] Vicki: game outfit 6 of 15
+[  1359.180] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1359.181] invincibility applied to the new player ped
+[  1359.835] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1360.058] model 0x63073d1ee4a0783a: requested with outfit b30dd3b8 (id 13ee48c8 ff030404, request word 0x400d)
+[  1360.059] Loading Vicki...
+[  1360.282] spawned ped model 0x63073d1ee4a0783a in its outfit b30dd3b8 at (-6885.4, 2263.6, 18.6)
+[  1360.284] player model: now model 0x63073d1ee4a0783a
+[  1360.285] character Vicki: game outfit b30dd3b8 (game outfit 7 of 15)
+[  1360.286] Vicki: game outfit 7 of 15
+[  1360.324] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1360.325] invincibility applied to the new player ped
+[  1361.788] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1362.010] model 0x63073d1ee4a0783a: requested with outfit 7d0f2f8b (id 13ee48c8 ff030404, request word 0x4005)
+[  1362.011] Loading Vicki...
+[  1362.236] spawned ped model 0x63073d1ee4a0783a in its outfit 7d0f2f8b at (-6885.4, 2263.6, 18.6)
+[  1362.238] player model: now model 0x63073d1ee4a0783a
+[  1362.240] character Vicki: game outfit 7d0f2f8b (game outfit 8 of 15)
+[  1362.241] Vicki: game outfit 8 of 15
+[  1362.280] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1362.282] invincibility applied to the new player ped
+[  1362.954] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1363.176] model 0x63073d1ee4a0783a: requested with outfit 3aa513a1 (id 13ee48c8 ff030404, request word 0x4061)
+[  1363.177] Loading Vicki...
+[  1363.400] spawned ped model 0x63073d1ee4a0783a in its outfit 3aa513a1 at (-6885.4, 2263.6, 18.6)
+[  1363.402] player model: now model 0x63073d1ee4a0783a
+[  1363.403] character Vicki: game outfit 3aa513a1 (game outfit 9 of 15)
+[  1363.404] Vicki: game outfit 9 of 15
+[  1363.440] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1363.441] invincibility applied to the new player ped
+[  1367.283] menu: closed on page 0 row 1 (1 page(s) deep): kept for the next opening
+[  1367.284] menu: closed, the movie is off the game's draw list
+[  1398.260] menu: opened where it was: page 0 row 1, 1 page(s) deep
+[  1398.262] menu: on screen
+[  1398.263] menu: shown (the game's UI is 3840 x 2160)
+[  1398.280] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1399.596] menu: step Down from the keyboard
+[  1400.327] menu: step Enter from the keyboard
+[  1400.908] menu: step Down from the keyboard
+[  1401.251] menu: step Up from the keyboard
+[  1401.459] menu: step Enter from the keyboard
+[  1402.190] menu: step Up from the keyboard
+[  1402.532] menu: step Up from the keyboard
+[  1402.718] menu: step Up from the keyboard
+[  1402.905] menu: step Up from the keyboard
+[  1403.053] menu: step Up from the keyboard
+[  1403.204] menu: step Up from the keyboard
+[  1403.337] menu: step Up from the keyboard
+[  1414.330] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.331] model 0x9132b1fa6b156c7c: requested (id 0xb00aed7, request word 0x00e9)
+[  1414.367] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.387] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.407] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.445] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.483] spawn: model 0x9132b1fa6b156c7c box z -0.30..0.98, ground 17.69: origin at 18.13 (was 18.61)
+[  1414.484] spawned model 0x9132b1fa6b156c7c at (-6802.7, 2211.9, 18.1)
+[  1414.787] spawn: seated after 300 ms
+[  1422.545] menu: closed on page 0 row 2 (1 page(s) deep): kept for the next opening
+[  1422.547] menu: closed, the movie is off the game's draw list
+[  1432.624] menu: opened where it was: page 0 row 2, 1 page(s) deep
+[  1432.626] menu: on screen
+[  1432.627] menu: shown (the game's UI is 3840 x 2160)
+[  1432.644] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1438.365] menu: step Up from the controller
+[  1438.697] menu: step Enter from the controller
+[  1439.290] menu: step Down from the controller
+[  1439.749] menu: step Up from the controller
+[  1439.912] menu: step Enter from the controller
+[  1440.308] menu: step Down from the controller
+[  1440.533] menu: step Down from the controller
+[  1440.718] menu: step Down from the controller
+[  1440.924] menu: step Enter from the controller
+[  1440.946] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1441.157] model 0x63073d1ee4a0783a: requested with outfit ee0086ae (id 13ee48c8 ff030404, request word 0x40d4)
+[  1441.158] Loading Vicki...
+[  1441.365] spawned ped model 0x63073d1ee4a0783a in its outfit ee0086ae at (-6805.3, 2213.8, 18.7)
+[  1441.368] player model: now model 0x63073d1ee4a0783a
+[  1441.368] character Vicki: game outfit ee0086ae (game outfit 10 of 15)
+[  1441.369] Vicki: game outfit 10 of 15
+[  1441.385] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1441.386] invincibility applied to the new player ped
+[  1443.025] menu: step Enter from the controller
+[  1443.045] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1443.282] model 0x63073d1ee4a0783a: requested with outfit c4b276e5 (id 13ee48c8 ff030404, request word 0x4074)
+[  1443.283] Loading Vicki...
+[  1443.505] spawned ped model 0x63073d1ee4a0783a in its outfit c4b276e5 at (-6805.3, 2213.8, 18.7)
+[  1443.507] player model: now model 0x63073d1ee4a0783a
+[  1443.508] character Vicki: game outfit c4b276e5 (game outfit 11 of 15)
+[  1443.509] Vicki: game outfit 11 of 15
+[  1443.524] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1443.525] invincibility applied to the new player ped
+[  1444.218] menu: step Enter from the controller
+[  1444.220] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1444.454] model 0x63073d1ee4a0783a: requested with outfit 565770a3 (id 13ee48c8 ff030404, request word 0x40ec)
+[  1444.456] Loading Vicki...
+[  1444.655] spawned ped model 0x63073d1ee4a0783a in its outfit 565770a3 at (-6805.3, 2213.8, 18.7)
+[  1444.657] player model: now model 0x63073d1ee4a0783a
+[  1444.658] character Vicki: game outfit 565770a3 (game outfit 12 of 15)
+[  1444.659] Vicki: game outfit 12 of 15
+[  1444.694] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1444.695] invincibility applied to the new player ped
+[  1448.101] menu: step Enter from the controller
+[  1448.121] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1448.340] model 0x63073d1ee4a0783a: requested with outfit 97fd0004 (id 13ee48c8 ff030404, request word 0x4097)
+[  1448.342] Loading Vicki...
+[  1448.542] spawned ped model 0x63073d1ee4a0783a in its outfit 97fd0004 at (-6805.3, 2213.8, 18.7)
+[  1448.544] player model: now model 0x63073d1ee4a0783a
+[  1448.544] character Vicki: game outfit 97fd0004 (game outfit 13 of 15)
+[  1448.545] Vicki: game outfit 13 of 15
+[  1448.582] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1448.584] invincibility applied to the new player ped
+[  1449.455] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1449.670] model 0x63073d1ee4a0783a: requested with outfit 85d0dbb0 (id 13ee48c8 ff030404, request word 0x4144)
+[  1449.672] Loading Vicki...
+[  1449.871] spawned ped model 0x63073d1ee4a0783a in its outfit 85d0dbb0 at (-6805.3, 2213.8, 18.7)
+[  1449.873] player model: now model 0x63073d1ee4a0783a
+[  1449.874] character Vicki: game outfit 85d0dbb0 (game outfit 14 of 15)
+[  1449.874] Vicki: game outfit 14 of 15
+[  1449.909] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1449.911] invincibility applied to the new player ped
+[  1450.906] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1451.128] model 0x63073d1ee4a0783a: requested with outfit 738ab724 (id 13ee48c8 ff030404, request word 0x40d0)
+[  1451.129] Loading Vicki...
+[  1451.332] spawned ped model 0x63073d1ee4a0783a in its outfit 738ab724 at (-6805.3, 2213.8, 18.7)
+[  1451.334] player model: now model 0x63073d1ee4a0783a
+[  1451.335] character Vicki: game outfit 738ab724 (game outfit 15 of 15)
+[  1451.335] Vicki: game outfit 15 of 15
+[  1451.372] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1451.373] invincibility applied to the new player ped
+[  1452.287] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1452.488] spawned ped model 0x63073d1ee4a0783a in its outfit c9754acf at (-6805.3, 2213.8, 18.7)
+[  1452.490] player model: now model 0x63073d1ee4a0783a
+[  1452.491] character Vicki: game outfit c9754acf (game outfit 1 of 15)
+[  1452.491] Vicki: game outfit 1 of 15
+[  1452.529] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1452.530] invincibility applied to the new player ped
+[  1454.026] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1454.249] spawned ped model 0x63073d1ee4a0783a in its outfit 31979dc0 at (-6805.3, 2213.8, 18.7)
+[  1454.251] player model: now model 0x63073d1ee4a0783a
+[  1454.252] character Vicki: game outfit 31979dc0 (game outfit 2 of 15)
+[  1454.253] Vicki: game outfit 2 of 15
+[  1454.289] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1454.291] invincibility applied to the new player ped
+[  1455.429] character Vicki: 0 remembered look(s), 15 game outfit(s)
+[  1455.665] spawned ped model 0x63073d1ee4a0783a in its outfit 79468438 at (-6805.3, 2213.8, 18.7)
+[  1455.668] player model: now model 0x63073d1ee4a0783a
+[  1455.669] character Vicki: game outfit 79468438 (game outfit 3 of 15)
+[  1455.670] Vicki: game outfit 3 of 15
+[  1455.685] invincible: damage multipliers 0, damage-proof flags 0x7f (were 0x0, the ped's own 0x0, multipliers were all 0: false)
+[  1455.686] invincibility applied to the new player ped
+[  1457.612] menu: closed on page 0 row 1 (1 page(s) deep): kept for the next opening
+[  1457.614] menu: closed, the movie is off the game's draw list
+[  1488.679] menu: opened where it was: page 0 row 1, 1 page(s) deep
+[  1488.681] menu: on screen
+[  1488.682] menu: shown (the game's UI is 3840 x 2160)
+[  1488.699] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1494.178] menu: step Escape from the controller
+[  1494.199] menu: closed, the movie is off the game's draw list
+[  1501.924] menu: opened where it was: page 0 row 1, 1 page(s) deep
+[  1501.926] menu: on screen
+[  1501.927] menu: shown (the game's UI is 3840 x 2160)
+[  1501.945] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1503.153] menu: step Enter from the keyboard
+[  1503.677] menu: step Down from the keyboard
+[  1503.885] menu: step Down from the keyboard
+[  1504.080] menu: step Down from the keyboard
+[  1504.249] menu: step Down from the keyboard
+[  1505.543] menu: step Enter from the keyboard
+[  1505.584] body: 150 control(s) for model 63073d1ee4a0783a
+[  1505.601] memory: 1 region question(s) took 5 ms or more since the last such line; the slowest 8.6 ms, in a run of 1046 MB
+[  1507.412] menu: step Escape from the keyboard
+[  1507.829] menu: step Down from the keyboard
+[  1508.211] menu: step Down from the keyboard
+[  1508.648] menu: step Down from the keyboard
+[  1509.113] menu: step Down from the keyboard
+[  1509.640] menu: step Down from the keyboard
+[  1523.399] first person (game): off: mode 0 -> 0, previous 0 -> 0
+[  1523.401] first-person: enabled (fov=80, near=0.28, in_vehicle=false)
+[  1523.401] First person: on
+[  1524.235] first-person: disabled
+[  1524.237] First person: off
+[  1526.812] free camera: on
+[  1546.230] menu: closed on page 0 row 8 (1 page(s) deep): kept for the next opening
+[  1546.232] menu: closed, the movie is off the game's draw list
+[  1556.527] menu: opened where it was: page 0 row 8, 1 page(s) deep
+[  1556.528] menu: on screen
+[  1556.529] menu: shown (the game's UI is 3840 x 2160)
+[  1556.546] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1558.013] menu: step Up from the keyboard
+[  1558.209] menu: step Up from the keyboard
+[  1558.546] menu: step Up from the keyboard
+[  1559.218] menu: step Up from the keyboard
+[  1559.479] menu: step Up from the keyboard
+[  1559.952] menu: step Up from the keyboard
+[  1560.574] menu: step Down from the keyboard
+[  1560.750] menu: step Down from the keyboard
+[  1560.930] menu: step Down from the keyboard
+[  1561.066] menu: step Down from the keyboard
+[  1561.241] menu: step Down from the keyboard
+[  1561.440] menu: step Down from the keyboard
+[  1575.718] ignored by police: on (crimes ignored now: Some(true))
+[  1575.720] Ignored by police: on
+[  1577.556] never wanted: on (level 0 (highest 0), points 0, cap 0 (game's default 17010), threshold 5 = 9500, 6 = 17011: the cap is below the six-star threshold)
+[  1577.557] Never wanted: on
+[  1577.561] saved current settings to the trainer's settings.toml
+[  1578.855] Wanted level cleared
+[  1581.438] wanted: 0 -> asked 0, now 0: level 0 (highest 0), points 0, cap 0 (game's default 17010), threshold 5 = 9500, 6 = 17011: the cap is below the six-star threshold
+[  1581.440] Wanted level: no stars
+[  1582.723] menu: closed on page 0 row 4 (1 page(s) deep): kept for the next opening
+[  1582.725] menu: closed, the movie is off the game's draw list
+[  1592.813] menu: opened where it was: page 0 row 4, 1 page(s) deep
+[  1592.816] menu: on screen
+[  1592.817] menu: shown (the game's UI is 3840 x 2160)
+[  1592.832] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1593.197] menu: step Down from the keyboard
+[  1593.578] menu: step Down from the keyboard
+[  1593.766] menu: step Down from the keyboard
+[  1594.188] menu: step Escape from the keyboard
+[  1594.189] menu: closed on page 0 row 7 (1 page(s) deep): kept for the next opening
+[  1594.190] menu: closed, the movie is off the game's draw list
+[  1595.157] menu: opened where it was: page 0 row 7, 1 page(s) deep
+[  1595.159] menu: on screen
+[  1595.160] menu: shown (the game's UI is 3840 x 2160)
+[  1595.176] pad: the D-pad, A, B, LB and RB drive the menu (the host holds them back)
+[  1595.347] menu: step Down from the keyboard
+[  1595.558] menu: step Down from the keyboard
+[  1595.845] menu: step Up from the keyboard
+[  1596.073] menu: step Enter from the keyboard
+[  1596.921] menu: step Down from the keyboard
+[  1597.585] menu: step Up from the keyboard
+[  1597.777] menu: step Enter from the keyboard
+[  1598.105] menu: step Down from the keyboard
+[  1598.295] menu: step Down from the keyboard
+[  1598.483] menu: step Down from the keyboard
+[  1598.753] menu: step Enter from the keyboard
+[  1599.815] menu: step Down from the keyboard
+[  1617.690] menu: closed on page 0 row 8 (1 page(s) deep): kept for the next opening
+[  1617.692] menu: closed, the movie is off the game's draw list
